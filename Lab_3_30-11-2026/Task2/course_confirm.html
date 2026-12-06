@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Registration Form</title>
+</head>
+<body>
+
+<div align="center">
+
+  <p><em>"Heaven's Light is Our Guide"</em></p>
+  <h2>RAJSHAHI UNIVERSITY OF ENGINEERING &amp; TECHNOLOGY, BANGLADESH</h2>
+  <h3>Course Registration / Course Adjustment Form</h3>
+  <h3>Department of Electronics &amp; Telecommunication Engineering</h3>
+
+  <form action="course_confirm.html" method="get">
+
+    <p>
+      <label for="roll">Roll No:</label>
+      <input type="text" id="roll" name="roll" required
+             pattern="[0-9]{7}" title="7-digit roll, e.g. 2304029"
+             placeholder="2304029" size="10">
+
+      <label for="regno">Registration No with Session:</label>
+      <input type="text" id="regno" name="regno" required
+             pattern="[0-9]{1,4}" placeholder="752" size="5"> /
+      <input type="text" id="regsession" name="regsession" required
+             pattern="[0-9]{4}-[0-9]{4}" title="Format: 2023-2024"
+             placeholder="2023-2024" size="10" aria-label="Registration session">
+    </p>
+
+    <p>
+      <label for="fullname">Name:</label>
+      <input type="text" id="fullname" name="fullname" size="60" required>
+    </p>
+
+    <p>
+      <label for="acsession">Academic session with Semester:</label>
+      <input type="text" id="acsession" name="acsession" required
+             pattern="[0-9]{4}-[0-9]{4}" title="Format: 2023-2024"
+             placeholder="2023-2024" size="10">
+      (
+      <label>
+        <input type="checkbox" name="semester" value="3rd" required> 3rd
+      </label>
+      <label>
+        <input type="checkbox" name="semester" value="4th"> 4th
+      </label>
+      /
+      <label>
+        <input type="checkbox" name="term" value="odd" required> ODD
+      </label>
+      <label>
+        <input type="checkbox" name="term" value="even"> EVEN
+      </label>
+      )
+    </p>
+
+    <p>
+      <label for="prevcredit">Previously earned credit:</label>
+      <input type="number" id="prevcredit" name="prevcredit"
+             min="0" max="200" step="0.01" required placeholder="18.75" size="6">
+    </p>
+
+    <table border="1" cellpadding="6" cellspacing="0" align="center">
+      <tr>
+        <th scope="row">Course No. of Backlog courses</th>
+        <td><input type="text" id="backlog" name="backlog" value="0" size="20"
+                   aria-label="Backlog courses"></td>
+      </tr>
+    </table>
+
+    <p>Courses to be registered in this semester:</p>
+
+    <table border="1" cellpadding="6" cellspacing="0" align="center">
+      <thead>
+        <tr>
+          <th scope="col">Select</th>
+          <th scope="col">Course No.</th>
+          <th scope="col">Course Title</th>
+          <th scope="col">Credit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="checkbox" id="c1" name="course" value="ETE 3111" checked></td>
+          <th scope="row"><label for="c1">ETE 3111</label></th>
+          <td>Digital Communication</td>
+          <td>3.00</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c2" name="course" value="ETE 3112" checked></td>
+          <th scope="row"><label for="c2">ETE 3112</label></th>
+          <td>Sessional Based on ETE 3111</td>
+          <td>0.75</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c3" name="course" value="ETE 3113" checked></td>
+          <th scope="row"><label for="c3">ETE 3113</label></th>
+          <td>Microwave Engineering</td>
+          <td>3.00</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c4" name="course" value="ETE 3114" checked></td>
+          <th scope="row"><label for="c4">ETE 3114</label></th>
+          <td>Sessional Based on ETE 3113</td>
+          <td>0.75</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c5" name="course" value="ETE 3115" checked></td>
+          <th scope="row"><label for="c5">ETE 3115</label></th>
+          <td>Numerical Methods in Engineering</td>
+          <td>3.00</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c6" name="course" value="ETE 3116" checked></td>
+          <th scope="row"><label for="c6">ETE 3116</label></th>
+          <td>Sessional Based on ETE 3115</td>
+          <td>0.75</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c7" name="course" value="ETE 3117" checked></td>
+          <th scope="row"><label for="c7">ETE 3117</label></th>
+          <td>Control System</td>
+          <td>3.00</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c8" name="course" value="ETE 3118" checked></td>
+          <th scope="row"><label for="c8">ETE 3118</label></th>
+          <td>Sessional Based on ETE 3117</td>
+          <td>0.75</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c9" name="course" value="EEE 3153" checked></td>
+          <th scope="row"><label for="c9">EEE 3153</label></th>
+          <td>Power System</td>
+          <td>3.00</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c10" name="course" value="EEE 3154" checked></td>
+          <th scope="row"><label for="c10">EEE 3154</label></th>
+          <td>Sessional Based on EEE 3153</td>
+          <td>0.75</td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" id="c11" name="course" value="CSE 3154" checked></td>
+          <th scope="row"><label for="c11">CSE 3154</label></th>
+          <td>Web Programming</td>
+          <td>1.50</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="3">Total Credit of this Semester</th>
+          <td>20.25</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <p>
+      <label for="comment">Adviser's Comment (if any):</label><br>
+      <textarea id="comment" name="comment" rows="3" cols="80"></textarea>
+    </p>
+
+    <br><br>
+
+    <table border="0" width="100%" cellpadding="6" cellspacing="0">
+      <tr>
+        <td><input type="hidden" name="sig_student" value=""></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <th scope="col"><hr>Signature of the Student</th>
+        <th scope="col"><hr>Signature of the Adviser</th>
+        <th scope="col"><hr>Signature of the Controller</th>
+      </tr>
+    </table>
+
+    <p>
+      <label for="date">Date:</label>
+      <input type="date" id="date" name="date" required>
+    </p>
+
+    <p><em>Students are asked to cross out the irrelevant Terms.</em></p>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Clear</button>
+
+  </form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<center>
+<head>
+  <title>Hall Seat Application Form</title>
+</head>
+<body>
+
+  <h2>Hall Seat Application Form</h2>
+
+  <form>
+    <fieldset>
+      <legend><b>1. Applicant Details</b></legend>
+      <label>Name (Required): <input type="text" name="name" required></label><br><br>
+      <label>Roll (Required): <input type="text" name="roll" required></label><br><br>
+      <label>Gender (Required):
+        <select name="gender" required>
+          <option value="">-- Select Gender --</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+      </label><br><br>
+      <label>Department (Required):
+        <select name="department" required>
+          <option value="">-- Select Department --</option>
+          <option value="CSE">CSE</option>
+          <option value="EEE">EEE</option>
+          <option value="ME">ME</option>
+          <option value="Civil">Civil</option>
+          <option value="IPE">IPE</option>
+          <option value="ECE">ECE</option>
+          <option value="ETE">ETE</option>
+          <option value="MTE">MTE</option>
+          <option value="MSE">MSE</option>
+          <option value="GCE">GCE</option>
+          <option value="URP">URP</option>
+          <option value="Arch">Arch</option>
+        </select>
+      </label><br><br>
+      <label>Date of Birth (Required): <input type="date" name="dob" required></label>
+    </fieldset><br>
+
+    <fieldset>
+      <legend><b>2. Permanent Address</b></legend>
+      <label>Village / House &amp; Road (Required): <input type="text" name="address" required></label><br><br>
+      <label>Post Office (Required): <input type="text" name="post_office" required></label><br><br>
+      <label>Upazila / Thana (Required): <input type="text" name="upazila" required></label><br><br>
+      <label>District (Required): <input type="text" name="district" required></label><br><br>
+      <label>Division (Required): <input type="text" name="division" required></label>
+    </fieldset><br>
+
+    <fieldset>
+      <legend><b>3. Academic Results</b></legend>
+      <label>SSC GPA (Required): <input type="number" name="ssc_gpa" step="0.01" min="0" max="5" required></label><br><br>
+      <label>HSC GPA (Required): <input type="number" name="hsc_gpa" step="0.01" min="0" max="5" required></label><br><br>
+      <label>Current CGPA (Required): <input type="number" name="cgpa" step="0.01" min="0" max="4" required></label>
+    </fieldset><br>
+
+    <fieldset>
+      <legend><b>4. Hall Preference</b></legend>
+      <label>1st Choice (Required):
+        <select name="first_choice" required>
+          <option value="">-- Select Hall --</option>
+          <optgroup label="Male Halls">
+            <option value="Shahid President Ziaur Rahman Hall">Shahid President Ziaur Rahman Hall</option>
+            <option value="Shaheed Lieutenant Selim Hall">Shaheed Lieutenant Selim Hall</option>
+            <option value="Shahid Abdul Hamid Hall">Shahid Abdul Hamid Hall</option>
+            <option value="Tin Shed Hall">Tin Shed Hall</option>
+            <option value="Male Hall-1">Male Hall-1</option>
+            <option value="Male Hall-2">Male Hall-2</option>
+          </optgroup>
+          <optgroup label="Female Halls">
+            <option value="Female Hall-1">Female Hall-1</option>
+            <option value="Female Hall-2">Female Hall-2</option>
+          </optgroup>
+        </select>
+      </label><br><br>
+
+      <label>2nd Choice:
+        <select name="second_choice">
+          <option value="">-- Select Hall --</option>
+          <optgroup label="Male Halls">
+            <option value="Shahid President Ziaur Rahman Hall">Shahid President Ziaur Rahman Hall</option>
+            <option value="Shaheed Lieutenant Selim Hall">Shaheed Lieutenant Selim Hall</option>
+            <option value="Shahid Abdul Hamid Hall">Shahid Abdul Hamid Hall</option>
+            <option value="Tin Shed Hall">Tin Shed Hall</option>
+            <option value="Male Hall-1">Male Hall-1</option>
+            <option value="Male Hall-2">Male Hall-2</option>
+          </optgroup>
+          <optgroup label="Female Halls">
+            <option value="Female Hall-1">Female Hall-1</option>
+            <option value="Female Hall-2">Female Hall-2</option>
+          </optgroup>
+        </select>
+      </label><br><br>
+
+      <p>Note: Male applicants must choose from Male Halls only, and Female applicants must choose from Female Halls only. Hall preference among department-wise applicants will be preferred comparing CGPA.</p>
+    </fieldset><br>
+
+    <button type="submit">Apply</button>
+    <button type="reset">Clear</button>
+  </form>
+</center>
+</body>
+</html>
